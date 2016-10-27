@@ -13,10 +13,10 @@ Toiminnot sovelluksen käyttäjän näkökulmasta:
 Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja tiedonkäsittely kerrokset.
 
 ## 3. Tietovarastot
-Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne käyttäjä tallentaa lisäämänsä tiedot.
+Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedot tallennetaan.
 
 ## 4. Käyttöliittymä
-Sovelluksen käyttöliittymä on yksinkertainen, jossa on Menu ylhäällä ja viewport3D alhaalla.
+Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu kahdesta kontrollista, jotka ovat ylhäällä sijaitseva Menu ja alhaalla sijaitseva viewport3D.
 
 ## 5. Kirjastot
 * Media3D
