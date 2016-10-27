@@ -4,7 +4,7 @@
 Sovellukseen voidaan tuoda 3D-karttoja binäärisestä formaatista Y, jonka jälkeen ladattua mallia voidaan katsella 3D-tilassa käyttäen hiirtä ja näppäimistöä.
 
 Toiminnot sovelluksen käyttäjän näkökulmasta:
-* 3D-kartan lataaminen.
+* Karttojen lataaminen.
 * Mallien lisääminen.
 * Mallien poistaminen.
 * Tallennus
