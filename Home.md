@@ -25,10 +25,10 @@ Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu
 ## 6. Aikataulu
 | VKO | Aika | Tehtävä |
 |:----:|:----:|:----:|
-| 43 | 5 h | Scene (3D) |
-| 44 | 15 h | Camera (Rotations) |
+| 43 | 5 h | 3D scene |
+| 44 | 15 h | Camera |
 | 45 | 10 h | File-loader (Format) |
-| 46 | 20 h | Ray picking (Mouse) |
+| 46 | 20 h | Ray picking |
 | 47 | 10 h | Data storage (XML) |
 | 48 | 15 h | Varaus |
 | 49 | 5 h | Viimeistely |
