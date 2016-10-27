@@ -1,7 +1,7 @@
 # IIO13200-HTYO
 
 ## 1. Käyttötarkoitus
-Sovellukseen voidaan tuoda 3D-karttoja binäärisestä formaatista Y, jonka jälkeen ladattua mallia voidaan katsella 3D-tilassa käyttäen hiirtä ja näppäimistöä.
+Sovellukseen voidaan tuoda 3D-karttoja binäärisestä formaatista Y, jonka jälkeen ladattua mallia voidaan katsella 3D-tilassa käyttäen hiirtä sekä näppäimistöä. Katselutilassa käyttäjä pystyy lisäämään karttaan muita 3D-malleja, kuten puita ja kiviä. Lopuksi käyttäjän lisäämä tieto tallennetaan XML-tiedostoon.
 
 Toiminnot sovelluksen käyttäjän näkökulmasta:
 * Karttojen lataaminen.
