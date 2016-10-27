@@ -1,16 +1,22 @@
 # IIO13200-HTYO
 
 ## 1. Käyttötarkoitus
-Sovelluksella voidaan ladata 3D-malleja X binäärisestä formaatista Y, jonka jälkeen ladattua mallia X voidaan katsoa käyttäen hiirtä ja näppäimistöä.
+Sovellukseen voidaan tuoda 3D-karttoja binäärisestä formaatista Y, jonka jälkeen ladattua mallia voidaan katsella 3D-tilassa käyttäen hiirtä ja näppäimistöä.
+
+Toiminnot sovelluksen käyttäjän näkökulmasta:
+* 3D-kartan lataaminen.
+* Mallien lisääminen.
+* Mallien poistaminen.
+* Tallennus
 
 ## 2. Arkkitehtuuri
 Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja tiedonkäsittely kerrokset.
 
 ## 3. Tietovarastot
-Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne käyttäjä tallentaa kaiken tiedon.
+Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne käyttäjä tallentaa lisäämänsä tiedot.
 
 ## 4. Käyttöliittymä
-Sovelluksen käyttöliittymä on yksinkertainen, Grid jossa on Menu ylhäällä ja viewport3D alhaalla.
+Sovelluksen käyttöliittymä on yksinkertainen, jossa on Menu ylhäällä ja viewport3D alhaalla.
 
 ## 5. Kirjastot
 * Media3D
