@@ -1,7 +1,7 @@
 # IIO13200-HTYO
 
 ## 1. Käyttötarkoitus
-Sovellukseen voidaan tuoda karttoja formaatista X, jonka jälkeen ladattua mallia voidaan katsella 3D-tilassa käyttäen hiirtä sekä näppäimistöä. Katselutilassa käyttäjä voi lisätä karttaan muita malleja, kuten puita ja kiviä. Lopuksi käyttäjän lisäämä tieto tallennetaan XML-tiedostoon.
+Sovellukseen voidaan tuoda karttoja bitmap (BMP) formaatista, jonka jälkeen ladattua mallia voidaan katsella 3D-tilassa käyttäen hiirtä sekä näppäimistöä. Katselutilassa käyttäjä voi lisätä karttaan muita malleja, kuten puita ja kiviä. Lopuksi käyttäjän lisäämä tieto tallennetaan XML-tiedostoon.
 
 Toiminnot sovelluksen käyttäjän näkökulmasta:
 * Karttojen lataaminen.
@@ -14,6 +14,9 @@ Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja
 
 ## 3. Tietovarastot
 Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedot tallennetaan.
+
+* XML (read/write)
+* BMP (read)
 
 ## 4. Käyttöliittymä
 Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu kahdesta kontrollista, jotka ovat ylhäällä sijaitseva Menu ja alhaalla sijaitseva viewport3D.
