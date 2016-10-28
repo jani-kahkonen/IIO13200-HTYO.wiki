@@ -32,8 +32,8 @@ Windows Presentation Foundation API:
 | 43 | 5 h | 3D scene |
 | 44 | 15 h | 3D camera |
 | 45 | 10 h | BMP file loader |
-| 46 | 20 h | Ray picking |
+| 46 | 25 h | Ray picking |
 | 47 | 10 h | XML file loader |
-| 48 | 15 h | Varaus |
-| 49 | 5 h | Viimeistely |
+| 48 | 10 h | Test |
+| 49 | 5 h | Test |
 Arvio käytettävästä ajasta 80 h.
