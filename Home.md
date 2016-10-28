@@ -1,7 +1,7 @@
 # IIO13200-HTYO
 
 ## 1. Käyttötarkoitus
-Sovellukseen voidaan tuoda karttoja bitmap (BMP) formaatista, jonka jälkeen ladattua mallia voidaan katsella 3D-tilassa käyttäen hiirtä sekä näppäimistöä. Katselutilassa käyttäjä voi lisätä karttaan muita malleja, kuten puita ja kiviä. Lopuksi käyttäjän lisäämä tieto tallennetaan XML-tiedostoon.
+Sovellukseen voidaan tuoda karttoja bitmap (BMP) formaatista, jonka jälkeen tuotua karttaa voidaan katsella 3D-tilassa käyttäen hiirtä sekä näppäimistöä. Katselutilassa käyttäjä voi lisätä karttaan muita objekteja, kuten esimerkiksi puita ja kiviä. Lopuksi käyttäjän lisäämä tieto voidaan tallentaa XML-tiedostoon.
 
 Toiminnot sovelluksen käyttäjän näkökulmasta:
 * Karttojen tuominen.
