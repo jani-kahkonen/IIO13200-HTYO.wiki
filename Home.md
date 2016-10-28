@@ -29,10 +29,10 @@ Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu
 | VKO | Aika | Tehtävä |
 |:----:|:----:|:----:|
 | 43 | 5 h | 3D scene |
-| 44 | 15 h | Camera |
-| 45 | 10 h | File-loader (Format) |
+| 44 | 15 h | 3D camera |
+| 45 | 10 h | BMP file loader |
 | 46 | 20 h | Ray picking |
-| 47 | 10 h | Data storage (XML) |
+| 47 | 10 h | XML file loader |
 | 48 | 15 h | Varaus |
 | 49 | 5 h | Viimeistely |
 Arvio käytettävästä ajasta 80 h.
