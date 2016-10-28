@@ -22,8 +22,9 @@ Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedo
 Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu kahdesta kontrollista, jotka ovat ylhäällä sijaitseva Menu ja alhaalla sijaitseva viewport3D.
 
 ## 5. Kirjastot
+Windows Presentation Foundation API:
 * Media3D
-* Xml
+* Data
 
 ## 6. Aikataulu
 | VKO | Aika | Tehtävä |
