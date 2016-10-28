@@ -5,10 +5,10 @@ Sovellukseen voidaan tuoda karttoja bitmap (BMP) formaatista, jonka jälkeen lad
 
 Toiminnot sovelluksen käyttäjän näkökulmasta:
 * Karttojen lataaminen.
-* Mallien lisääminen.
-* Mallien poistaminen.
-* Tallentaminen.
-* Lataaminen.
+* Objektien lisääminen.
+* Objektien poistaminen.
+* Objektien tallentaminen.
+* Objektien avaaminen.
 
 ## 2. Arkkitehtuuri
 Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja tiedonkäsittely kerrokset.
