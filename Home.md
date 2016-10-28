@@ -12,6 +12,8 @@ Toiminnot sovelluksen käyttäjän näkökulmasta:
 ## 2. Arkkitehtuuri
 Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja tiedonkäsittely kerrokset.
 
+Kuva tulee myöhemmin...
+
 ## 3. Tietovarastot
 Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedot tallennetaan.
 
@@ -20,6 +22,8 @@ Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedo
 
 ## 4. Käyttöliittymä
 Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu kahdesta kontrollista, jotka ovat ylhäällä sijaitseva Menu ja alhaalla sijaitseva viewport3D.
+
+Kuva tulee myöhemmin...
 
 ## 5. Kirjastot
 Windows Presentation Foundation API:
