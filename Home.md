@@ -4,7 +4,7 @@
 Sovellukseen voidaan tuoda karttoja bitmap (BMP) formaatista, jonka jälkeen ladattua mallia voidaan katsella 3D-tilassa käyttäen hiirtä sekä näppäimistöä. Katselutilassa käyttäjä voi lisätä karttaan muita malleja, kuten puita ja kiviä. Lopuksi käyttäjän lisäämä tieto tallennetaan XML-tiedostoon.
 
 Toiminnot sovelluksen käyttäjän näkökulmasta:
-* Karttojen lataaminen.
+* Karttojen tuominen.
 * Objektien lisääminen.
 * Objektien poistaminen.
 * Objektien tallentaminen.
