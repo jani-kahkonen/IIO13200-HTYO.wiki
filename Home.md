@@ -7,7 +7,8 @@ Toiminnot sovelluksen käyttäjän näkökulmasta:
 * Karttojen lataaminen.
 * Mallien lisääminen.
 * Mallien poistaminen.
-* Tallennus
+* Tallentaminen.
+* Lataaminen.
 
 ## 2. Arkkitehtuuri
 Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja tiedonkäsittely kerrokset.
