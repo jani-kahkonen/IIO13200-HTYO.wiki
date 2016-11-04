@@ -32,13 +32,13 @@ Windows Presentation Foundation API:
 * Data
 
 ## 6. Aikataulu
-| VKO | Aika | Tehtävä |
-|:----:|:----:|:----:|
-| 43 | 5 h | 3D scene |
-| 44 | 15 h | 3D camera |
-| 45 | 10 h | BMP file loader |
-| 46 | 25 h | Ray picking |
-| 47 | 10 h | XML file loader |
-| 48 | 10 h | Test |
-| 49 | 5 h | Test |
+| VKO | Aika | Tehtävä | Tila
+|:----:|:----:|:----:|:----:|
+| 43 | 5 h | 3D scene | 1 |
+| 44 | 15 h | 3D camera | 1 |
+| 45 | 10 h | BMP file loader | 1 |
+| 46 | 25 h | Ray picking | 0 |
+| 47 | 10 h | XML file loader | 0 |
+| 48 | 10 h | Test | 0 |
+| 49 | 5 h | Test | 0 |
 Arvio käytettävästä ajasta 80 h.
