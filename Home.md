@@ -12,7 +12,7 @@ Toiminnot sovelluksen käyttäjän näkökulmasta:
 ## 2. Arkkitehtuuri
 Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja tiedonkäsittely kerrokset.
 
-![](http://student.labranet.jamk.fi/~H9575/IIO13200/Architecture.png)
+![](https://student.labranet.jamk.fi/~H9575/IIO13200/Architecture.png)
 
 ## 3. Tietovarastot
 Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedot tallennetaan.
