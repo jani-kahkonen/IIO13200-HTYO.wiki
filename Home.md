@@ -12,7 +12,7 @@ Toiminnot sovelluksen käyttäjän näkökulmasta:
 ## 2. Arkkitehtuuri
 Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja tiedonkäsittely kerrokset.
 
-![](http://student.labranet.jamk.fi/~H9575/IIO13200/Architecture.png)
+![Arkkitehtuuri](http://student.labranet.jamk.fi/~H9575/IIO13200/Architecture.png)
 
 ## 3. Tietovarastot
 Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedot tallennetaan.
@@ -23,7 +23,7 @@ Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedo
 ## 4. Käyttöliittymä
 Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu kahdesta kontrollista, jotka ovat ylhäällä sijaitseva Menu ja alhaalla sijaitseva viewport3D.
 
-![](http://student.labranet.jamk.fi/~H9575/IIO13200/Kuva01.png)
+![Käyttöliittymä](http://student.labranet.jamk.fi/~H9575/IIO13200/Kuva01.png)
 
 ## 5. Kirjastot
 Windows Presentation Foundation API:
