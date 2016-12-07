@@ -6,7 +6,6 @@ Sovellukseen voidaan tuoda karttoja grayscale kuvista, jonka jälkeen tuotua kar
 Toiminnot sovelluksen käyttäjän näkökulmasta:
 * Karttojen tuominen.
 * Objektien lisääminen.
-* Objektien poistaminen.
 * Objektien tallentaminen.
 * Objektien avaaminen.
 
@@ -38,8 +37,8 @@ Windows Presentation Foundation API:
 | 43 | 5 h | 3D scene | 1 |
 | 44 | 15 h | 3D camera | 1 |
 | 45 | 10 h | BMP file loader | 1 |
-| 46 | 25 h | Ray picking | 0 |
-| 47 | 10 h | XML file loader | 0 |
-| 48 | 10 h | Test | 0 |
-| 49 | 5 h | Test | 0 |
+| 46 | 25 h | Ray picking | 1 |
+| 47 | 10 h | XML file loader | 1 |
+| 48 | 10 h | Test | 1 |
+| 49 | 5 h | Test | 1 |
 Arvio käytettävästä ajasta 80 h.
