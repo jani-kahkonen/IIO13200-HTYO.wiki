@@ -14,6 +14,8 @@ Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja
 
 ![Arkkitehtuuri](http://student.labranet.jamk.fi/~H9575/IIO13200/Architecture.png)
 
+[Kuva](http://student.labranet.jamk.fi/~H9575/IIO13200/Architecture.png)
+
 ## 3. Tietovarastot
 Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedot tallennetaan.
 
@@ -24,6 +26,8 @@ Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedo
 Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu kahdesta kontrollista, jotka ovat ylhäällä sijaitseva Menu ja alhaalla sijaitseva viewport3D.
 
 ![Käyttöliittymä](http://student.labranet.jamk.fi/~H9575/IIO13200/Kuva01.PNG)
+
+[Kuva](http://student.labranet.jamk.fi/~H9575/IIO13200/Kuva01.PNG)
 
 ## 5. Kirjastot
 Windows Presentation Foundation API:
