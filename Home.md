@@ -23,7 +23,7 @@ Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedo
 ## 4. Käyttöliittymä
 Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu kahdesta kontrollista, jotka ovat ylhäällä sijaitseva Menu ja alhaalla sijaitseva viewport3D.
 
-![Käyttöliittymä](http://student.labranet.jamk.fi/~H9575/IIO13200/Kuva01.png)
+![Käyttöliittymä](http://student.labranet.jamk.fi/~H9575/IIO13200/Kuva01.PNG)
 
 ## 5. Kirjastot
 Windows Presentation Foundation API:
