@@ -11,6 +11,7 @@ Toiminnot sovelluksen käyttäjän näkökulmasta:
 
 ## 2. Arkkitehtuuri
 Sovellus tulee käyttämään 3-kerros arkkitehtuuria, jossa esitys, logiikka ja tiedonkäsittely kerrokset.
+
 ![Arkkitehtuuri](http://student.labranet.jamk.fi/~H9575/IIO13200/Architecture.png)
 
 [Kuva](http://student.labranet.jamk.fi/~H9575/IIO13200/Architecture.png)
@@ -23,6 +24,7 @@ Sovellus tulee käyttämään tietovarastonaan XML-tiedostoa, jonne kaikki tiedo
 
 ## 4. Käyttöliittymä
 Sovelluksen käyttöliittymä on hyvin yksinkertainen. Käyttöliittymä koostuu kahdesta kontrollista, jotka ovat ylhäällä sijaitseva Menu ja alhaalla sijaitseva viewport3D.
+
 ![Käyttöliittymä](http://student.labranet.jamk.fi/~H9575/IIO13200/Kuva01.PNG)
 
 [Kuva](http://student.labranet.jamk.fi/~H9575/IIO13200/Kuva01.PNG)
